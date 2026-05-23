@@ -12,12 +12,12 @@ Helium, as the name suggest it is a lightweight AI agent that runs locally with 
 
 # Objectives
 I am focused on creating the basic tools needed for an agent first then I can add more explicit features catering to specific tasks. The current goals are to have these tools:
-- File manipulation
-- Web search
-- Research execution
-- Bash commands
-- Long term memory
-- Context utilization and compression
+- [ ] File manipulation
+- [x] Web search
+- [x] Research execution
+- [ ] Bash commands
+- [x] Long term memory
+- [ ] Context utilization and compression
 
 Then I tend to improve the voice recognition because it kind a sucks now. That will be the next big feature after the fundamentals are done right.
 
