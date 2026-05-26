@@ -15,7 +15,7 @@ I am focused on creating the basic tools needed for an agent first then I can ad
 - [ ] File manipulation
 - [x] Web search
 - [x] Research execution
-- [ ] Bash commands
+- [x] Bash commands
 - [x] Long term memory
 - [ ] Context utilization and compression
 
